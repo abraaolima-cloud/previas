@@ -58,6 +58,11 @@ details p{color:var(--cinza);margin:10px 0 0}
 footer{text-align:center;color:var(--cinza);font-size:13px;padding:24px 16px 96px}
 .flutuante{position:fixed;right:16px;bottom:16px;z-index:9;box-shadow:0 8px 24px rgba(0,0,0,.18)}
 @media (max-width:720px){
+  .hero{display:block;min-height:0;background:#2a1a20}
+  .hero::after{display:none}
+  .hero picture{display:block}
+  .hero img{position:relative;display:block;height:340px;object-position:50% 42%}
+  .hero .conteudo{padding:22px 20px 30px}
   .hero h1{font-size:28px}
   .cards,.passos{grid-template-columns:1fr}
   .numeros{grid-template-columns:1fr 1fr 1fr}
